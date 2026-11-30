@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABRAÇO • Buscar Campanhas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo-area" href="home.html">
+      <span class="logo-caixa">ABRAÇO</span>
+      <span class="logo-texto">Rede Solidária</span>
+    </a>
+    <nav class="menu-links" id="menu-principal" aria-label="Navegação principal">
+      <a class="menu-link" href="home.html">Início</a>
+      <a class="menu-link" href="buscar.html">Campanhas</a>
+    </nav>
+    <div class="menu-botoes" id="botoes-usuario">
+      <span class="etiqueta etiqueta-azul">Doador</span>
+      <a class="botao botao-sair" href="../index.html">Sair</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; flex-wrap:wrap;">
+      <div class="barra-busca" style="max-width:740px;">
+        <span aria-hidden="true">🔍</span>
+        <input id="campo-busca-lista" type="text" aria-label="Pesquisar entidade ou item" placeholder="Procurar entidade, item ou campanha emergencial..." />
+        <a class="botao botao-primario botao-pequeno" href="buscar.html">Buscar</a>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <span class="botao botao-primario">☰ Lista</span>
+        <span class="botao botao-claro">🗺 Mapa</span>
+      </div>
+    </div>
+
+    <div class="layout-busca">
+      <aside class="card">
+        <h1 class="titulo-destaque" style="font-size:20px;">Filtros</h1>
+        <div class="grupo-filtro">
+          <h4>Categoria</h4>
+          <label class="opcao-filtro"><input type="radio" name="filtro-cat" value="Todas" checked /> Todas</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-cat" value="Roupas" /> Roupas</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-cat" value="Alimentos" /> Alimentos</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-cat" value="Material Escolar" /> Material Escolar</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-cat" value="Emergência" /> Emergência</label>
+        </div>
+        <div class="grupo-filtro">
+          <h4>Urgência</h4>
+          <label class="opcao-filtro"><input type="radio" name="filtro-urg" value="Todas" checked /> Todas</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-urg" value="Alta" /> Alta</label>
+          <label class="opcao-filtro"><input type="radio" name="filtro-urg" value="Média" /> Média</label>
+        </div>
+      </aside>
+
+      <div id="resultado-busca-lista">
+        <article class="card card-instituicao">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <strong class="titulo-destaque" style="font-size:18px;">Campanha do Agasalho 2026</strong>
+              <span class="etiqueta etiqueta-verde">✓ Verificada</span>
+              <span class="etiqueta etiqueta-vermelha">Urgência Alta</span>
+            </div>
+            <div style="color:#6B5E58;font-size:14px;">Abrigo Esperança • Rua Exemplo, 100 - Centro</div>
+            <div style="font-weight:700;font-size:14px;margin-top:4px;">Precisa de: Casacos infantis, Cobertores</div>
+          </div>
+          <a class="botao botao-primario" href="campanha.html">Ver Necessidades</a>
+        </article>
+        <article class="card card-instituicao">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <strong class="titulo-destaque" style="font-size:18px;">Volta às Aulas 2026</strong>
+              <span class="etiqueta etiqueta-verde">✓ Verificada</span>
+              <span class="etiqueta etiqueta-amarela">Urgência Média</span>
+            </div>
+            <div style="color:#6B5E58;font-size:14px;">Casa da Criança • Av. Central, 420 - Jardim Camburi</div>
+            <div style="font-weight:700;font-size:14px;margin-top:4px;">Precisa de: Cadernos, Mochilas, Lápis</div>
+          </div>
+          <a class="botao botao-primario" href="campanha.html">Ver Necessidades</a>
+        </article>
+        <article class="card card-instituicao">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <strong class="titulo-destaque" style="font-size:18px;">Cesta de Alimentos</strong>
+              <span class="etiqueta etiqueta-verde">✓ Verificada</span>
+              <span class="etiqueta etiqueta-vermelha">Urgência Alta</span>
+            </div>
+            <div style="color:#6B5E58;font-size:14px;">Lar Semente Você • Rua das Flores, 55 - Laranjeiras</div>
+            <div style="font-weight:700;font-size:14px;margin-top:4px;">Precisa de: Cestas básicas, Leite em pó</div>
+          </div>
+          <a class="botao botao-primario" href="campanha.html">Ver Necessidades</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-base">© 2026 ABRAÇO Rede Solidária • Projeto Interdisciplinar de Desenvolvimento Web</div>
+  </footer>
+</body>
+</html>
